@@ -1,0 +1,54 @@
+/* stile desktop */
+.wpsmartfeedback-wrapper {
+  width: 780px;
+  margin: 24px auto;
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+  background: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+.wpsmartfeedback-title {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+.wpsmartfeedback-wrapper label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+.wpsmartfeedback-wrapper input[type="text"],
+.wpsmartfeedback-wrapper input[type="email"],
+.wpsmartfeedback-wrapper textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+.wpsmartfeedback-wrapper button {
+  background: #0073aa;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.wpsmartfeedback-admin {
+  width: 920px;
+  margin: 24px auto;
+  padding: 16px;
+  border: 1px solid #eee;
+  background: #fff;
+}
+.wpsmartfeedback-list li {
+  padding: 10px;
+  border-bottom: 1px solid #f1f1f1;
+  cursor: pointer;
+}
+.wpsmartfeedback-list li:hover {
+  background: #fafafa;
+}

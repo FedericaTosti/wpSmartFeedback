@@ -1,0 +1,10 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 2,
+  "name": "wpsmartfeedback/list",
+  "title": "wpSmartFeedback List",
+  "category": "widgets",
+  "editorScript": "file:../js/blocks-wpsmartfeedback-list.js",
+  "render": "wpsmartfeedback_list_render",
+  "attributes": {}
+}
